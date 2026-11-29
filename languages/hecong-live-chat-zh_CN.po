@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Hecong Live Chat 0.1.0\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Hecong Live Chat"
+msgstr "合从在线客服"
+
+msgid "Add Hecong live chat to your website with a web channel ID."
+msgstr "填写网页渠道编号，在网站上添加合从在线客服。"
+
+msgid "Enter only the web channel ID from your Hecong installation code."
+msgstr "请只填写合从安装代码里的网页渠道编号。"
+
+msgid "When live chat is enabled, your browser connects to Hecong to load the chat. Hecong processes visit and device information to provide the service. If you start a chat, Hecong receives your messages and any information you choose to share so the support team for this site can respond."
+msgstr "网站启用在线客服后，您的浏览器会连接合从并加载聊天入口。合从会处理访问与设备信息以提供服务。发起咨询后，合从会接收您发送的消息及主动提供的信息，方便网站客服回复。"
+
+msgid "Hecong Privacy Policy"
+msgstr "合从隐私政策"
+
+msgid "Web channel ID"
+msgstr "网页渠道编号"
+
+msgid "Copy the value of data-channel-id from your Hecong installation code. Clear this field to stop loading chat."
+msgstr "复制合从安装代码中 data-channel-id 的值。清空后保存，插件就会停止加载客服入口。"
+
+msgid "Saving a channel ID allows browsers to connect to Hecong on supported pages. Remove any old Hecong installation code before saving, then clear the page cache."
+msgstr "保存编号后，访客打开支持的页面时，浏览器会连接合从。请先移除原先添加的合从接入代码，再保存并清理页面缓存。"
+
+msgid "Find your channel ID"
+msgstr "去哪里找渠道编号"
