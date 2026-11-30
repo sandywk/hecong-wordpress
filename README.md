@@ -51,6 +51,10 @@
 - [网页渠道安装代码说明](https://docs.aihecong.com/channels/web/install-code)
 - 使用中遇到问题，可以在本仓库提 Issue，或到[合从官网](https://aihecong.com/)找在线客服
 
+## 关于合从
+
+[合从](https://aihecong.com/)是一套在线客服系统，把网站、App、小程序和微信的客户咨询收进一个工作台，AI 客服先答常见问题，答不了再转人工。
+
 ## 许可
 
 插件代码采用 [GPLv2 或更高版本](LICENSE)。合从客服服务本身适用其服务条款。
