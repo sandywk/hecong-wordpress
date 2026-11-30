@@ -1,4 +1,5 @@
 === Hecong Live Chat ===
+Contributors: aihecong
 Tags: live chat, customer support, chat
 Requires at least: 6.2
 Tested up to: 7.1
