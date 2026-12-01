@@ -43,7 +43,7 @@
 
 插件本身不做统计，不加广告，不在你的页面上放任何署名或链接。
 
-[隐私政策](https://aihecong.com/private) · [服务条款](https://aihecong.com/agreement)
+[隐私政策](https://aihecong.com/private) · [服务条款](https://docs.aihecong.com/legal/service-agreement)
 
 ## 文档与支持
 

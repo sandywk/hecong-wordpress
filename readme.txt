@@ -40,7 +40,7 @@ This plugin connects to [Hecong](https://aihecong.com/), an external live chat s
 
 After an administrator saves a channel ID, visitors’ browsers request the SDK at `https://assets.aihecong.com/sdk/hecong.js` on supported pages. The SDK uses the configured channel ID to open the right chat entry. Hecong receives browser request, visit and device information to provide the widget. When visitors start a conversation, Hecong receives messages and any information they choose to share, so the support team can reply. An empty configuration does not connect to the service.
 
-[Installation documentation](https://docs.aihecong.com/channels/web/install-code) | [Terms of Service](https://aihecong.com/agreement) | [Privacy Policy](https://aihecong.com/private)
+[Installation documentation](https://docs.aihecong.com/channels/web/install-code) | [Terms of Service](https://docs.aihecong.com/legal/service-agreement) | [Privacy Policy](https://aihecong.com/private)
 
 == Changelog ==
 

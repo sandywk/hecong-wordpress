@@ -11,23 +11,17 @@
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: hecong-live-chat
- * Domain Path: /languages
  *
  * @package HecongLiveChat
  */
 
 defined( 'ABSPATH' ) || exit;
 
-add_action( 'init', 'hecong_live_chat_load_translations' );
 add_action( 'admin_init', 'hecong_live_chat_register_settings' );
 add_action( 'admin_init', 'hecong_live_chat_add_privacy_policy_content' );
 add_action( 'admin_menu', 'hecong_live_chat_add_settings_page' );
 add_action( 'wp_enqueue_scripts', 'hecong_live_chat_enqueue_loader' );
 add_filter( 'script_loader_tag', 'hecong_live_chat_add_channel_attribute', 10, 2 );
-
-function hecong_live_chat_load_translations() {
-	load_plugin_textdomain( 'hecong-live-chat', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
-}
 
 function hecong_live_chat_register_settings() {
 	register_setting(
