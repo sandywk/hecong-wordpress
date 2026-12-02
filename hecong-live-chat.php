@@ -3,7 +3,7 @@
  * Plugin Name: Hecong Live Chat
  * Plugin URI: https://docs.aihecong.com/channels/web/platforms/wordpress
  * Description: Add Hecong live chat to your website with a web channel ID.
- * Version: 0.1.0
+ * Version: 0.1.1
  * Requires at least: 6.2
  * Requires PHP: 7.4
  * Author: Hecong
@@ -89,12 +89,17 @@ function hecong_live_chat_render_settings() {
 						<label for="hecong-live-chat-channel-id"><?php esc_html_e( 'Web channel ID', 'hecong-live-chat' ); ?></label>
 					</th>
 					<td>
-						<input type="text" class="regular-text code" id="hecong-live-chat-channel-id" name="hecong_live_chat_channel_id" value="<?php echo esc_attr( $channel_id ); ?>" maxlength="128" spellcheck="false" aria-describedby="hecong-live-chat-help">
-						<p class="description" id="hecong-live-chat-help"><?php esc_html_e( 'Copy the value of data-channel-id from your Hecong installation code. Clear this field to stop loading chat.', 'hecong-live-chat' ); ?></p>
-						<p><?php esc_html_e( 'Saving a channel ID allows browsers to connect to Hecong on supported pages. Remove any old Hecong installation code before saving, then clear the page cache.', 'hecong-live-chat' ); ?></p>
+						<input type="text" class="regular-text code" id="hecong-live-chat-channel-id" name="hecong_live_chat_channel_id" value="<?php echo esc_attr( $channel_id ); ?>" placeholder="0190a1b2-c3d4-7e5f-8a9b-0c1d2e3f4a5b" maxlength="128" spellcheck="false" aria-describedby="hecong-live-chat-help">
+						<p class="description" id="hecong-live-chat-help"><?php esc_html_e( 'Enter only the value inside data-channel-id="..." from your Hecong web channel installation code (not the full script tag). Clear this field and save to disable chat.', 'hecong-live-chat' ); ?></p>
+						<ol>
+							<li><?php esc_html_e( 'Sign up or log in to Hecong, create a web channel in Settings > Channels, and open its Installation Code page.', 'hecong-live-chat' ); ?></li>
+							<li><?php esc_html_e( 'Copy the channel ID value, paste it above, and click Save Changes.', 'hecong-live-chat' ); ?></li>
+							<li><?php esc_html_e( 'Remove any old Hecong embed code and clear your page cache, then check a public page.', 'hecong-live-chat' ); ?></li>
+						</ol>
 						<p>
-							<a href="https://docs.aihecong.com/channels/web/install-code#snippet"><?php esc_html_e( 'Find your channel ID', 'hecong-live-chat' ); ?></a>
-							· <a href="https://aihecong.com/private"><?php esc_html_e( 'Hecong Privacy Policy', 'hecong-live-chat' ); ?></a>
+							<a href="https://docs.aihecong.com/channels/web/platforms/wordpress" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Step-by-step setup guide & how to get a channel ID', 'hecong-live-chat' ); ?></a>
+							· <a href="https://aihecong.com/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Hecong Website', 'hecong-live-chat' ); ?></a>
+							· <a href="https://aihecong.com/private" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Hecong Privacy Policy', 'hecong-live-chat' ); ?></a>
 						</p>
 					</td>
 				</tr>
@@ -120,7 +125,7 @@ function hecong_live_chat_enqueue_loader() {
 		return;
 	}
 
-	wp_enqueue_script( 'hecong-live-chat-loader', plugins_url( 'assets/loader.js', __FILE__ ), array(), '0.1.0', true );
+	wp_enqueue_script( 'hecong-live-chat-loader', plugins_url( 'assets/loader.js', __FILE__ ), array(), '0.1.1', true );
 	wp_script_add_data( 'hecong-live-chat-loader', 'hecong_channel_id', $channel_id );
 }
 

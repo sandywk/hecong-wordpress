@@ -1,10 +1,10 @@
 === Hecong Live Chat ===
 Contributors: aihecong
-Tags: live chat, customer support, chat
+Tags: live chat, customer support, chat, woocommerce, online chat
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,9 +20,9 @@ Check [Hecong support](https://aihecong.com/) for service availability in your r
 
 == Installation ==
 
-1. Upload the plugin ZIP in Plugins > Add New Plugin > Upload Plugin and activate it.
-2. In Hecong, open your web channel’s installation code and copy the value of `data-channel-id`.
-3. Open Settings > Hecong Live Chat, enter the ID and save. Open a public page and check for the chat entry.
+1. In your WordPress admin, go to Plugins > Add New Plugin, search for "Hecong Live Chat", and click Install Now then Activate.
+2. Sign up or log in to [Hecong](https://aihecong.com/), create a web channel in Settings > Channels, open its Installation Code page, and copy the value inside `data-channel-id="..."`.
+3. Open Settings > Hecong Live Chat in WordPress, paste only the channel ID value, and click Save Changes. Open a public page and confirm the chat button appears.
 
 == Frequently Asked Questions ==
 
@@ -43,6 +43,10 @@ After an administrator saves a channel ID, visitors’ browsers request the SDK 
 [Installation documentation](https://docs.aihecong.com/channels/web/install-code) | [Terms of Service](https://docs.aihecong.com/legal/service-agreement) | [Privacy Policy](https://aihecong.com/private)
 
 == Changelog ==
+
+= 0.1.1 =
+* Improve settings page onboarding with step-by-step guidance, channel ID placeholder, and direct link to the WordPress setup guide.
+* Update installation instructions for WordPress.org directory search.
 
 = 0.1.0 =
 * Add web channel configuration and load the Hecong chat entry on supported pages.
